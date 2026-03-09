@@ -1,0 +1,43 @@
+// using System;
+// using System.Text;
+
+// namespace MyFirstApi
+// {
+//     class Vikas
+//     {
+//         static void Main(string[] args)
+//         {
+//             // Value type example
+//             int a = 10;
+//             int b = a;
+//             b = 20;
+//             Console.WriteLine(a); // Output: 10
+//             Console.WriteLine(b); // Output: 20
+
+//             // Reference type example
+//             var list1 = new List<int> { 1, 2, 3 };
+//             var list2 = list1;
+//             list2.Add(4);
+//             Console.WriteLine(string.Join(", ", list1)); // Output: 1, 2, 3, 4
+//             Console.WriteLine(string.Join(", ", list2)); // Output: 1, 2, 3, 4
+
+//             var name1 = new String("Vikas");
+//             var name2 = name1;
+//             name2 += "Maury";
+//             Console.WriteLine(name1);
+//             Console.WriteLine(name2);
+//             StringBuilder stringBuilder = new StringBuilder("Vikas Maury is a Software Engineer.");
+//             Console.WriteLine(stringBuilder.Length);
+//             Console.WriteLine(stringBuilder);
+
+//         }
+//     }
+//     class Shivam
+//     {
+//         public static void Helper()
+//         {
+//             Console.WriteLine("My Name is Vikas");
+//         }
+//     }
+// }
+
